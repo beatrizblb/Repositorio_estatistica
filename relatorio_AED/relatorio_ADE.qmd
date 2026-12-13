@@ -1,6 +1,6 @@
 ---
 title: "Analise exploratoria dos dados"
-author: "Beatriz"
+author: "Beatriz Lopes Braga e Vandson Lira Rufino"
 format: html
 execute:
   echo: false
