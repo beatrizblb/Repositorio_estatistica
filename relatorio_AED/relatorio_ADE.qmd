@@ -6,6 +6,7 @@ execute:
 editor: 
   markdown: 
     wrap: 72
+embed-resources: true
 ---
 
 \###
