@@ -1,12 +1,21 @@
 ---
-title: "Trabalho Prático de Análise Exploratória de Dados "
-author: "Beatriz Lopes Braga Vandson Lira Rufino"
+title: "Trabalho Prático de Análise Exploratória de Dados"
+author: "Beatriz Lopes Braga; Vandson Lira Rufino"
+lang: pt
+format:
+  html:
+    toc: true
+    toc-title: "Sumário"
+    number-sections: false
+    theme: cosmo
+    embed-resources: true
 execute:
   echo: false
-editor: 
-  markdown: 
+  warning: false
+  message: false
+editor:
+  markdown:
     wrap: 72
-embed-resources: true
 ---
 
 \###
